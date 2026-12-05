@@ -1,4 +1,4 @@
-<img src="embr-logo-rounded.png" alt="EMBR logo" align="right" width="120">
+<img src="embr-logo-rounded-05DEC26.png" alt="EMBR logo" align="right" width="120">
 
 embr-ux is a small ecosystem to make graphics, audio, user interactions a little more approachable.
 
