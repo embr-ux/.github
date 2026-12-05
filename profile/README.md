@@ -1,10 +1,10 @@
-<p align="center">
-  <img src="embr-logo-rounded.png" alt="EMBR logo" width="200">
-</p>
+<img src="embr-logo-rounded.png" alt="EMBR logo" align="right" width="120">
 
 embr-ux is a small ecosystem to make graphics, audio, user interactions a little more approachable.
 
 This project is code named **"Habitat"**.
+
+<br clear="right">
 
 ## Build status
 
