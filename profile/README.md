@@ -1,4 +1,8 @@
-<img src="embr-hero-banner-v2.svg" alt="embr-ux: Project Habitat" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/embr-ux/.github/raw/main/profile/embr-hero-banner-v3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/embr-ux/.github/raw/main/profile/embr-hero-banner-v3-light.svg">
+  <img src="embr-hero-banner-v3-light.svg" alt="embr-ux: Project Habitat" width="100%">
+</picture>
 
 <img src="embr-iris-05DEC26.svg" alt="EMBR logo" align="right" width="120">
 
@@ -8,7 +12,11 @@ This project is code named **"Habitat"**.
 
 <br clear="right">
 
-<img src="embr-terminal-tagline.svg" alt="GREETINGS. SHALL WE BUILD SOMETHING SMALL? > HABITAT // GRAPHICS / AUDIO / INTERACTION" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/embr-ux/.github/raw/main/profile/embr-terminal-tagline.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/embr-ux/.github/raw/main/profile/embr-terminal-tagline-v3-light.svg">
+  <img src="embr-terminal-tagline-v3-light.svg" alt="GREETINGS. SHALL WE BUILD SOMETHING SMALL? > HABITAT // GRAPHICS / AUDIO / INTERACTION" width="100%">
+</picture>
 
 ## Build status
 
