@@ -1,10 +1,14 @@
-<img src="embr-logo-rounded-05DEC26.png" alt="EMBR logo" align="right" width="120">
+<img src="embr-hero-banner-v2.svg" alt="embr-ux: Project Habitat" width="100%">
+
+<img src="embr-iris-05DEC26.svg" alt="EMBR logo" align="right" width="120">
 
 embr-ux is a small ecosystem to make graphics, audio, user interactions a little more approachable.
 
 This project is code named **"Habitat"**.
 
 <br clear="right">
+
+<img src="embr-terminal-tagline.svg" alt="GREETINGS. SHALL WE BUILD SOMETHING SMALL? > HABITAT // GRAPHICS / AUDIO / INTERACTION" width="100%">
 
 ## Build status
 
