@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/embr-ux/.github/raw/main/profile/embr-hero-banner-v3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/embr-ux/.github/raw/main/profile/embr-hero-banner-v3-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/embr-ux/.github/raw/main/profile/embr-hero-banner-v4-light.svg">
   <img src="embr-hero-banner-v3-light.svg" alt="embr-ux: Project Habitat" width="100%">
 </picture>
 
